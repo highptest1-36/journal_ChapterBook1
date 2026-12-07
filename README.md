@@ -6,6 +6,18 @@ The repository is a project page. It does not contain the implementation. Script
 
 ![Graphical abstract](figures/graphical_abstract.png)
 
+## Authors
+
+| Author | Affiliation | ORCID |
+|---|---|---|
+| Vu Minh Anh Nguyen<sup>a,1</sup> | Department of Artificial Intelligence, FPT University, Ho Chi Minh City, Vietnam | [0009-0007-8206-3329](https://orcid.org/0009-0007-8206-3329) |
+| Cao-Phuc Ha<sup>a,1</sup> | Department of Artificial Intelligence, FPT University, Ho Chi Minh City, Vietnam | [0009-0004-7024-5166](https://orcid.org/0009-0004-7024-5166) |
+| Trung Nguyen Quoc<sup>a,b,*</sup> | Department of Artificial Intelligence, FPT University, Ho Chi Minh City, Vietnam; Department of Cybernetics and Biomedical Engineering, Faculty of Electrical Engineering and Computer Science, VSB-Technical University of Ostrava, Ostrava, Czechia | [0000-0002-5500-3554](https://orcid.org/0000-0002-5500-3554) |
+| Huy Nguyen Xuan<sup>a</sup> | Department of Artificial Intelligence, FPT University, Ho Chi Minh City, Vietnam | [0009-0007-4947-4003](https://orcid.org/0009-0007-4947-4003) |
+| Vinh Truong Hoang<sup>c</sup> | Faculty of Information Technology, Ho Chi Minh City Open University, Ho Chi Minh City, Vietnam | [0000-0002-3464-3894](https://orcid.org/0000-0002-3464-3894) |
+
+<sup>1</sup> These authors contributed equally to this work. <sup>*</sup> Corresponding author of the manuscript.
+
 ## Overview
 
 Industrial visual inspection increasingly runs on embedded GPUs placed next to the camera. On such devices, detection accuracy, latency and energy per inspected image must be balanced within a small power budget.
