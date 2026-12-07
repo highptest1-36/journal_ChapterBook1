@@ -1,0 +1,5 @@
+detector,pcb1,pcb2,pcb3,pcb4,mean,throughput_img_per_s,model_size_mb,pixel_auroc_pcb1
+Autoencoder,0.731,0.92,0.719,0.89,0.815,268.0,5.3,0.712
+PaDiM,0.783,0.742,0.788,0.839,0.788,12.9,50.1,0.974
+PatchCore,0.768,0.826,0.825,0.982,0.8502,10.7,24.2,0.979
+EfficientAD,0.862,0.922,0.872,0.804,0.865,22.7,71.7,0.888

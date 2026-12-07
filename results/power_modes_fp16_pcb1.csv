@@ -1,0 +1,17 @@
+detector,power_mode,throughput_img_s,gpu_time_ms,mean_power_w,peak_power_w,energy_mj_per_img,gpu_temp_c,gpu_clock_mhz
+Autoencoder,7 W,396.6,2.514,6.4,6.9,16.0,53.3,387
+Autoencoder,15 W,960.8,1.036,8.6,9.5,9.0,56.0,577
+Autoencoder,25 W,1429.2,0.696,12.3,14.7,8.6,59.1,796
+Autoencoder,MAXN,1561.5,0.637,14.2,16.5,9.1,62.0,904
+PaDiM (backbone engine),7 W,406.0,2.455,6.6,7.2,16.3,53.8,387
+PaDiM (backbone engine),15 W,946.1,1.052,9.2,10.2,9.7,56.5,560
+PaDiM (backbone engine),25 W,1399.3,0.712,13.8,16.0,9.9,60.0,821
+PaDiM (backbone engine),MAXN,1528.8,0.651,15.3,18.0,10.0,62.9,902
+PatchCore (backbone engine),7 W,412.4,2.417,6.7,7.6,16.3,54.1,387
+PatchCore (backbone engine),15 W,949.7,1.048,9.1,10.2,9.6,56.8,560
+PatchCore (backbone engine),25 W,1407.9,0.707,13.8,15.9,9.8,60.9,821
+PatchCore (backbone engine),MAXN,1532.2,0.65,15.2,17.8,9.9,63.4,902
+EfficientAD,7 W,30.0,33.179,7.2,7.8,240.3,54.7,392
+EfficientAD,15 W,80.1,12.424,10.4,12.0,129.7,57.7,554
+EfficientAD,25 W,119.5,8.346,16.1,19.4,134.7,63.2,799
+EfficientAD,MAXN,126.4,7.889,17.6,21.4,139.0,65.8,881

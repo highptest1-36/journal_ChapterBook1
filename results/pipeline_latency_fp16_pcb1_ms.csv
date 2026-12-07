@@ -1,0 +1,9 @@
+detector,protocol,load,preprocess,h2d,inference,d2h,postprocess,total,img_s,inference_share_pct
+Autoencoder,A,30.8,5.0,0.3,2.8,0.3,0.5,39.7,25.2,8.6
+Autoencoder,B,29.45,15.08,incl.,3.31,incl.,0.54,48.4,20.7,6.8
+"PaDiM (backbone, placeholder score)",A,28.3,3.5,0.3,2.8,0.2,0.1,35.3,28.3,9.3
+"PaDiM (backbone, placeholder score)",B,29.29,14.68,incl.,3.2,incl.,0.14,47.33,21.1,6.8
+"PatchCore (backbone, placeholder score)",A,28.4,3.5,0.3,2.8,0.2,0.1,35.3,28.3,9.3
+"PatchCore (backbone, placeholder score)",B,29.67,14.73,incl.,3.22,incl.,0.14,47.78,20.9,6.7
+EfficientAD,A,29.5,3.6,0.3,25.3,0.2,0.2,59.1,16.9,43.7
+EfficientAD,B,28.95,13.88,incl.,25.78,incl.,0.15,68.78,14.5,37.5

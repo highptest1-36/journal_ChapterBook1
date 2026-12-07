@@ -1,0 +1,5 @@
+engine,power_mode,throughput_img_s,mean_power_w,energy_mj_per_img,peak_temp_c
+Autoencoder,25 W,1429.7,14.9,10.4,70.1
+Autoencoder,MAXN,1551.7,16.6,10.7,72.7
+PatchCore (backbone engine),25 W,1390.5,16.0,11.5,71.4
+PatchCore (backbone engine),MAXN,1533.9,18.0,11.7,74.6
