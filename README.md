@@ -43,7 +43,7 @@ The study does not propose a new detection algorithm. Its contribution is a tran
 
 - The intermediate **15 W and 25 W power modes gave the lowest engine energy per image** for all detectors: 8.6 to 9.7 mJ for the three lighter networks. The 7 W mode was the least energy-efficient despite its lowest power.
 - **Batching raised throughput by up to 25% but did not reduce energy per image**, because power rose with throughput.
-- **Short benchmark runs underestimated sustained power by 16 to 21%** compared with 300 s continuous operation.
+- **Sustained operation drew 16 to 21% more mean power than short benchmark runs.** Energy figures from short runs therefore underestimate the steady-state energy of continuous operation (300 s runs).
 - In the complete autoencoder pipeline, **image loading and preprocessing took 90 to 92% of the latency**. Faster inference engines therefore changed application throughput very little.
 - **Numerical portability was detector specific.** The autoencoder kept its accuracy after TensorRT conversion. The EfficientAD engine lost 0.09 to 0.47 in image-level AUROC.
 
@@ -155,6 +155,8 @@ Please also cite the VisA dataset:
   author    = {Zou, Yang and Jeong, Jongheon and Pemula, Latha and Zhang, Dongqing and Dabeer, Onkar},
   title     = {{SPot-the-Difference} Self-supervised Pre-training for Anomaly Detection and Segmentation},
   booktitle = {Computer Vision -- ECCV 2022},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {13690},
   publisher = {Springer, Cham},
   pages     = {392--408},
   year      = {2022},
